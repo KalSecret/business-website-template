@@ -1,0 +1,125 @@
+
+/* General Page Styling */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333333;
+}
+
+
+/* Navigation Bar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #222831;
+    color: white;
+
+    padding: 15px 40px;
+}
+
+.logo {
+    display: flex;
+    list-style: none;
+    align-items: flex-end;
+    gap: 5px;
+}
+
+.brand-title {
+  margin: 0;             /* Crucial: removes default <p> bottom margin so it sits flush */
+  font-size: 1.5rem;
+  line-height: 1;        /* Tightens vertical box height for cleaner bottom alignment */
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    align-items: flex-end;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+
+/* Welcome Section */
+
+.hero {
+    background-color: #393e46;
+    color: white;
+
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+.btn {
+    background-color: #00adb5;
+    color: white;
+    text-decoration: none;
+
+    border: none;
+    padding: 12px 25px;
+
+    cursor: pointer;
+}
+
+
+/* Services Section */
+
+.services {
+    padding: 40px;
+    text-align: center;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+
+    margin-top: 30px;
+}
+
+.card {
+    background-color: #00adb5;
+    color: white;
+    text-decoration: none;
+
+    font-size: 40px;
+
+    padding: 25px;
+    width: 180px;
+    height: 180px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #222831;
+    color: white;
+
+    text-align: center;
+    padding: 20px;
+}
